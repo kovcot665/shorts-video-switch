@@ -1,4 +1,4 @@
-# Shorts Control for YouTube プライバシーポリシー
+# ショート動画スイッチ プライバシーポリシー
 
 本拡張機能は、YouTubeのショートの表示をユーザーの設定に合わせて調整します。
 
@@ -16,4 +16,4 @@
 
 ## 連絡先
 
-[GitHub Issues](https://github.com/kovcot665/shorts-control-for-youtube/issues) でお問い合わせください。公開されるため個人情報は記載しないでください。
+[GitHub Issues](https://github.com/kovcot665/shorts-video-switch/issues) でお問い合わせください。公開されるため個人情報は記載しないでください。
